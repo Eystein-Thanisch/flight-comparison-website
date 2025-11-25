@@ -1,0 +1,38 @@
+{
+    "profile": "1",
+    "ads": [
+        { "slotKey": "top", "type": "html", "html": "<div><strong>Are you ready for the grand tour?</strong><br/>Get suited and booted for your European city break.</div>", "href": "https://example.com", "alt": "Top banner" },
+        { "slotKey": "footer", "type": "html", "html": "<div><h3>Fly smarter</h3><p>Compare routes and save.</p></div>", "href": "https://example.com" },
+        { "slotKey": "sidebar1", "type": "image", "src": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=900&auto=format&fit=crop", "href": "https://example.com", "alt": "Sidebar 1" },
+        { "slotKey": "sidebar2", "type": "image", "src": "/assets/img/image_3.png", "href": "https://example.com" }
+    ],
+    "promotedFlights": [
+        { "from": { "city": "New York", "code": "JFK" }, "to": { "city": "Rome", "code": "FCO" }, "airline": "Air France", "duration": "7h 05m", "stops": 0, "price": 299, "image": "https://live.staticflickr.com/2818/9559496358_13687f4464_b.jpg" },
+        { "from": { "city": "Rome", "code": "FCO" }, "to": { "city": "London", "code": "LHR" }, "airline": "British Airways", "duration": "1h 50m", "stops": 0, "price": 89, "image": "https://live.staticflickr.com/7486/27500303152_5578457f45_b.jpg" },
+        { "from": { "city": "Los Angeles", "code": "LAX" }, "to": { "city": "Tokyo", "code": "HND" }, "airline": "ANA", "duration": "11h 30m", "stops": 0, "price": 799, "image": "https://live.staticflickr.com/1970/44592014464_924e6730bc_b.jpg" }
+    ], 
+    "flights": [
+        { "from": { "city": "New York", "code": "JFK" }, "to": { "city": "London", "code": "LHR" }, "date": "2025-12-01", "airline": "British Airways", "duration": "6h 50m", "stops": 0, "price": 549, "departure": "20:30", "arrival": "08:20" },
+        { "from": { "city": "New York", "code": "JFK" }, "to": { "city": "London", "code": "LHR" }, "date": "2025-12-08", "airline": "United Airlines", "duration": "7h 05m", "stops": 0, "price": 515, "departure": "22:10", "arrival": "09:05" },
+        { "from": { "city": "Los Angeles", "code": "LAX" }, "to": { "city": "Tokyo", "code": "HND" }, "date": "2025-12-04", "airline": "ANA", "duration": "11h 30m", "stops": 0, "price": 799, "departure": "12:10", "arrival": "16:40" },
+        { "from": { "city": "San Francisco", "code": "SFO" }, "to": { "city": "Singapore", "code": "SIN" }, "date": "2025-12-15", "airline": "Singapore Airlines", "duration": "16h 45m", "stops": 0, "price": 999, "departure": "23:55", "arrival": "07:40" },
+        { "from": { "city": "Paris", "code": "CDG" }, "to": { "city": "Rome", "code": "FCO" }, "date": "2025-09-25", "airline": "Air France", "duration": "2h 05m", "stops": 0, "price": 99, "departure": "09:15", "arrival": "11:20" },
+        { "from": { "city": "Sydney", "code": "SYD" }, "to": { "city": "Melbourne", "code": "MEL" }, "date": "2025-09-27", "airline": "Qantas", "duration": "1h 35m", "stops": 0, "price": 79, "departure": "14:05", "arrival": "15:40" },
+        { "from": { "city": "Paris", "code": "CDG" }, "to": { "city": "Rome", "code": "FCO" }, "date": "2025-12-01", "airline": "EasyJet", "duration": "3h 05m", "stops": 0, "price": 30, "departure": "10:15", "arrival": "13:20" },
+        { "from": { "city": "Dubai", "code": "DXB" }, "to": { "city": "Mumbai", "code": "BOM" }, "date": "2025-12-01", "airline": "Emirates", "duration": "3h 10m", "stops": 0, "price": 210, "departure": "18:20", "arrival": "22:00" },
+        { "from": { "city": "New York", "code": "JFK" }, "to": { "city": "London", "code": "LHR" }, "date": "2025-12-12", "airline": "American Airlines", "duration": "7h 15m", "stops": 0, "price": 499, "departure": "18:45", "arrival": "06:00"},
+        { "from": { "city": "New York", "code": "JFK" }, "to": { "city": "London", "code": "LHR" }, "date": "2025-12-18", "airline": "Virgin Atlantic", "duration": "6h 40m", "stops": 0, "price": 575, "departure": "23:20", "arrival": "10:00" },
+        { "from": { "city": "New York", "code": "JFK" }, "to": { "city": "Rome", "code": "FCO" }, "date": "2025-12-31", "airline": "Virgin Atlantic", "duration": "7h 30m", "stops": 0, "price": 600, "departure": "22:30", "arrival": "09:00" },
+        { "from": { "city": "Los Angeles", "code": "LAX" }, "to": { "city": "Tokyo", "code": "HND" }, "date": "2025-12-06", "airline": "Japan Airlines", "duration": "11h 50m", "stops": 0, "price": 759, "departure": "10:35", "arrival": "15:25" },
+        { "from": { "city": "Los Angeles", "code": "LAX" }, "to": { "city": "Tokyo", "code": "HND" }, "date": "2025-12-11", "airline": "United Airlines", "duration": "13h 40m", "stops": 1, "price": 689, "departure": "08:20", "arrival": "17:05" },
+        { "from": { "city": "San Francisco", "code": "SFO" }, "to": { "city": "Singapore", "code": "SIN" }, "date": "2025-12-20", "airline": "United Airlines", "duration": "18h 30m", "stops": 1, "price": 899, "departure": "21:10", "arrival": "09:50" },
+        { "from": { "city": "San Francisco", "code": "SFO" }, "to": { "city": "Singapore", "code": "SIN" }, "date": "2025-12-23", "airline": "Philippine Airlines", "duration": "19h 55m", "stops": 1, "price": 845, "departure": "13:20", "arrival": "22:45" },
+        { "from": { "city": "Paris", "code": "CDG" }, "to": { "city": "Rome", "code": "FCO" }, "date": "2025-12-02", "airline": "ITA Airways", "duration": "2h 10m", "stops": 0, "price": 89, "departure": "07:40", "arrival": "09:50" },
+        { "from": { "city": "Paris", "code": "CDG" }, "to": { "city": "Rome", "code": "FCO" }, "date": "2025-12-05", "airline": "Vueling", "duration": "3h 20m", "stops": 1, "price": 69, "departure": "16:05", "arrival": "19:25" },
+        { "from": { "city": "Sydney", "code": "SYD" }, "to": { "city": "Melbourne", "code": "MEL" }, "date": "2025-12-03", "airline": "Virgin Australia", "duration": "1h 30m", "stops": 0, "price": 69, "departure": "09:20", "arrival": "10:50" },
+        { "from": { "city": "Sydney", "code": "SYD" }, "to": { "city": "Melbourne", "code": "MEL" }, "date": "2025-12-07", "airline": "Jetstar", "duration": "1h 40m", "stops": 0, "price": 49, "departure": "19:15", "arrival": "20:55" },
+        { "from": { "city": "Dubai", "code": "DXB" }, "to": { "city": "Mumbai", "code": "BOM" }, "date": "2025-12-06", "airline": "Air India", "duration": "3h 20m", "stops": 0, "price": 179, "departure": "08:45", "arrival": "13:35" },
+        { "from": { "city": "Dubai", "code": "DXB" }, "to": { "city": "Mumbai", "code": "BOM" }, "date": "2025-12-10", "airline": "IndiGo", "duration": "4h 45m", "stops": 1, "price": 149, "departure": "02:10", "arrival": "07:25" },
+        { "from": { "city": "Rome", "code": "FCO" }, "to": { "city": "New York", "code": "JFK" }, "date": "2025-11-07", "airline": "Virgin Atlantic", "duration": "7h 45m", "stops": 0, "price": 500, "departure": "23:15", "arrival": "07:00" }
+    ]
+}

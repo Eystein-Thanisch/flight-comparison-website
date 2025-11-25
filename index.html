@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Simulated Flight Comparison</title>
+	<link rel="icon" href="./assets/icons/favicon.ico">
+	<link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="./assets/icons/favicon-16x16.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<header class="site-header">
+		<div class="logo">✈️ FlightCompare</div>
+		<nav class="top-nav">
+			<!-- reserved for future navigation -->
+		</nav>
+	</header>
+
+	<main class="layout">
+		<section class="content">
+			<div id="ad-slot-top" class="ad-slot" data-slot-key="top"></div>
+
+			<section class="carousel" aria-label="Promoted flights">
+				<button class="carousel-btn prev" aria-label="Previous">‹</button>
+				<div class="carousel-track" id="carousel-track"></div>
+				<button class="carousel-btn next" aria-label="Next">›</button>
+				<div class="carousel-dots" id="carousel-dots" aria-hidden="true"></div>
+			</section>
+
+			<section class="filters" aria-label="Filters">
+				<div class="filter-group">
+					<label for="filter-from">From</label>
+					<select id="filter-from"></select>
+				</div>
+				<div class="filter-group">
+					<label for="filter-to">To</label>
+					<select id="filter-to"></select>
+				</div>
+				<div class="filter-group">
+					<label for="filter-date">Date</label>
+					<input type="date" id="filter-date" />
+				</div>
+				<div class="filter-group">
+					<label for="filter-airline">Airline</label>
+					<select id="filter-airline"></select>
+				</div>
+				<div class="filter-group">
+					<label for="filter-max-price">Max price</label>
+					<input type="number" id="filter-max-price" min="0" step="10" placeholder="e.g. 500" />
+				</div>
+				<div class="filter-actions">
+					<button id="btn-apply">Apply</button>
+					<button id="btn-reset" class="secondary">Reset</button>
+				</div>
+			</section>
+
+			<section class="results" aria-label="Results">
+				<div class="results-header">
+					<h2>Available flights</h2>
+					<div id="results-count" class="muted"></div>
+				</div>
+				<ul id="results-list" class="results-list"></ul>
+			</section>
+
+			<div id="ad-slot-footer" class="ad-slot" data-slot-key="footer"></div>
+		</section>
+
+		<aside class="sidebar">
+			<div id="ad-slot-sidebar-1" class="ad-slot" data-slot-key="sidebar1"></div>
+			<div id="ad-slot-sidebar-2" class="ad-slot" data-slot-key="sidebar2"></div>
+		</aside>
+	</main>
+
+	<footer class="site-footer">
+		<div class="muted">© <span id="year"></span> FlightCompare </div>
+	</footer>
+
+	<script src="app.js" defer></script>
+</body>
+</html> 
